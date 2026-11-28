@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>MapO Services | Your journey, your growth</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav class="wrap"><a class="brand" href="#home"><img src="logo.jpg" alt="MapO logo">MapO <span
+                    style="color:#a77750">services</span></a><button class="menu" id="menu" aria-label="Menu">☰</button>
+            <div class="links" id="links"><a href="#home">Home</a><a href="#services">Services</a><a
+                    href="#about">About</a><a href="#careers">Careers</a><a href="#tools">Tools</a><a
+                    href="#contact">Contact</a><button class="outline" id="theme" aria-label="Switch theme">◐</button><a
+                    class="btn gold" href="#register">Register</a></div>
+        </nav>
+    </header>
+    <main>
+        <section class="hero" id="home">
+            <div class="wrap split reveal">
+                <div><span class="eyebrow accent">People · Finance · Technology</span>
+                    <h1>Your journey,<br><span class="accent">your growth.</span></h1>
+                    <p>Find your next opportunity. Simplify your accounts. Build a stronger business with MapO Services.
+                    </p>
+                    <div class="actions"><a class="btn gold" href="#services">Explore solutions →</a><a
+                            class="btn outline" href="#careers">Find jobs</a></div>
+                </div>
+                <div class="hero-art"><img src="logo.jpg" alt="MapO Services brand">
+                    <h3>One partner. Three solutions.</h3>
+                    <div class="actions"><span class="pill">Recruitment</span><span class="pill">Accounting</span><span
+                            class="pill">Tally</span></div>
+                </div>
+            </div>
+        </section>
+        <section id="services">
+            <div class="wrap"><span class="eyebrow">Our expertise</span>
+                <h2>Solutions built around you.</h2>
+                <div class="grid" id="servicesGrid"></div>
+            </div>
+        </section>
+        <section class="white" id="about">
+            <div class="wrap split">
+                <div><span class="eyebrow">About MapO</span>
+                    <h2>Progress starts with the right partner.</h2>
+                    <p>We bring career support, accounting and Tally services together to help individuals and
+                        businesses move forward.</p>
+                </div>
+                <div class="card">
+                    <h3>How we work</h3>
+                    <details open>
+                        <summary>01 · Understand your needs</summary>
+                        <p>Choose a service and tell us your requirements.</p>
+                    </details>
+                    <details>
+                        <summary>02 · Explore solutions</summary>
+                        <p>Discuss suitable recruitment or business support options.</p>
+                    </details>
+                    <details>
+                        <summary>03 · Move forward</summary>
+                        <p>Coordinate next steps with the service team after launch.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+        <section id="careers">
+            <div class="wrap"><span class="eyebrow">Career opportunities</span>
+                <h2>Find a role that fits.</h2>
+                <p class="notice">Demo vacancies for interface testing only. Not actual job advertisements.</p>
+                <div class="toolbar"><input id="search" placeholder="Search roles or skills"
+                        aria-label="Search jobs"><select id="category">
+                        <option>All categories</option>
+                        <option>Accounting</option>
+                        <option>Recruitment</option>
+                        <option>Tally</option>
+                    </select><select id="location">
+                        <option>All locations</option>
+                        <option>Hyderabad</option>
+                        <option>Remote</option>
+                    </select><select id="sort">
+                        <option>Recommended</option>
+                        <option>Salary high to low</option>
+                        <option>Saved jobs</option>
+                    </select><button id="clear">Reset filters</button></div>
+                <p id="count" aria-live="polite"></p>
+                <div class="grid" id="jobs"></div>
+            </div>
+        </section>
+        <section class="white" id="register">
+            <div class="wrap split">
+                <div><span class="eyebrow">Candidate registration</span>
+                    <h2>Your next chapter starts here.</h2>
+                    <p>Try our guided profile builder. Your details are not sent or permanently stored.</p>
+                </div>
+                <form id="registration" class="card"><small id="stepLabel"></small>
+                    <div class="progress"><i id="progress"></i></div>
+                    <div class="step active">
+                        <h3>Personal details</h3><label>Full name<input name="name" required></label><label>Email<input
+                                name="email" type="email" required></label><label>Mobile<input name="phone" type="tel"
+                                pattern="[0-9]{10}" required></label>
+                    </div>
+                    <div class="step">
+                        <h3>Education & experience</h3><label>Qualification<input name="qualification"
+                                required></label><label>Experience<select name="experience">
+                                <option>Fresher</option>
+                                <option>1–3 years</option>
+                                <option>3+ years</option>
+                            </select></label><label>Preferred role<input name="role" id="role" required></label>
+                    </div>
+                    <div class="step">
+                        <h3>Resume & review</h3><label>Resume (optional)<input name="resume" type="file"
+                                accept=".pdf,.doc,.docx"></label>
+                        <div id="review"></div><label><input style="width:auto" type="checkbox" required> I understand
+                            this is a frontend preview.</label>
+                    </div>
+                    <div class="actions"><button type="button" class="outline" id="back">Back</button><button
+                            type="button" id="next">Continue →</button><button id="submit" hidden>Preview
+                            registration</button></div>
+                </form>
+            </div>
+        </section>
+        <section id="tools">
+            <div class="wrap"><span class="eyebrow">Business utilities</span>
+                <h2>Quick calculators</h2>
+                <div class="grid">
+                    <div class="card">
+                        <h3>GST calculator</h3><label>Amount before GST (₹)<input id="amount" type="number" min="0"
+                                value="1000"></label><label>GST rate<select id="rate">
+                                <option>5</option>
+                                <option>12</option>
+                                <option selected>18</option>
+                                <option>28</option>
+                            </select></label>
+                        <p id="gst"></p>
+                    </div>
+                    <div class="card">
+                        <h3>Salary estimator</h3><label>Annual CTC (₹)<input id="ctc" type="number" min="0"
+                                value="360000"></label><label>Estimated monthly deductions (₹)<input id="deduct"
+                                type="number" min="0" value="2000"></label>
+                        <p id="salary"></p><small>Illustrative estimate; not payroll or tax advice.</small>
+                    </div>
+                    <div class="card">
+                        <h3>Tally support</h3>
+                        <p>Explore installation, training, data migration and reporting support.</p><button
+                            onclick="choose('Tally')">Request a demo →</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="white" id="contact">
+            <div class="wrap split">
+                <div><span class="eyebrow">Get in touch</span>
+                    <h2>How can we help?</h2>
+                    <p>Official contact details will be added before launch.</p>
+                    <details>
+                        <summary>Can I apply for a job now?</summary>
+                        <p>This is a prototype. Live applications require backend integration.</p>
+                    </details>
+                    <details>
+                        <summary>Do you offer Tally training?</summary>
+                        <p>Tally training is included in the proposed service catalogue.</p>
+                    </details>
+                    <details>
+                        <summary>Can businesses request accounting support?</summary>
+                        <p>Yes, use the enquiry preview to explore the available categories.</p>
+                    </details>
+                </div>
+                <form id="enquiry" class="card"><label>Service<select
+                            id="service"></select></label><label>Requirement<select
+                            id="requirement"></select></label><label>Name<input required></label><label>Email<input
+                            type="email" required></label><label>Message<textarea required
+                            rows="3"></textarea></label><button>Preview enquiry →</button></form>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="wrap"><strong>MapO Services</strong>
+            <p>Your journey, your growth.</p><small>Frontend prototype · No live submissions</small>
+        </div>
+    </footer><button class="float gold" id="help">✦ Help</button>
+    <dialog id="modal">
+        <h3 id="modalTitle"></h3>
+        <div id="modalBody"></div><button class="outline"
+            onclick="document.getElementById('modal').close()">Close</button>
+    </dialog>
+    <div id="toast" class="toast" hidden role="status"></div>
+    <script src="public.js"></script>
+</body>
+
+</html>
